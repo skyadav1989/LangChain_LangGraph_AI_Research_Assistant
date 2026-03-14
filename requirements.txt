@@ -1,0 +1,15 @@
+
+langchain==0.2.16
+langchain-core==0.2.43
+langchain-community==0.2.16
+langgraph==0.2.34
+langchain-groq==0.1.9
+faiss-cpu
+sentence-transformers
+fastapi
+uvicorn
+python-multipart
+tavily-python
+aiofiles
+pypdf 
+langchain-huggingface
